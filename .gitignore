@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+poetry.lock
+pip-wheel-metadata/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+*.egg-info/
+*.eggs/
+build/
+dist/
+__pycache__/
+# logs
+*.log
+
+# IDEs
+.vscode/
+*.swp
+
+# system
+Thumbs.db

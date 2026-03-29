@@ -58,7 +58,12 @@ uvicorn app.main:app --reload
 5. Acesse a aplicação
 
 - Frontend: `http://127.0.0.1:8000`
+
+![alt text](image.png)
+
 - API docs: `http://127.0.0.1:8000/docs`
+
+![alt text](image-1.png)
 
 ## 🧩 Funcionalidades da API
 
